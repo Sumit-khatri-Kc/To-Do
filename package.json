@@ -1,0 +1,16 @@
+{
+  "name": "collaborative-todo-api",
+  "version": "1.0.0",
+  "description": "Collaborative To-Do REST API built with Express and MongoDB",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env server.js",
+    "start": "node --env-file-if-exists=.env server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1"
+  }
+}

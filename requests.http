@@ -1,0 +1,44 @@
+@host = http://localhost:3000
+@taskId = {{createTask.response.body.$._id}}
+
+###
+GET {{host}}/api/tasks
+
+###
+GET {{host}}/api/tasks?completed=true
+
+###
+# @name createTask
+POST {{host}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Prepare the group presentation",
+  "description": "Ask Saurav to review the slides",
+  "dueDate": "2026-12-20T12:00:00.000Z"
+}
+
+###
+POST {{host}}/api/tasks
+Content-Type: application/json
+
+{
+  "description": "This request is missing its title"
+}
+
+###
+GET {{host}}/api/tasks/{{taskId}}
+
+###
+PATCH {{host}}/api/tasks/{{taskId}}
+Content-Type: application/json
+
+{
+  "isCompleted": true
+}
+
+###
+GET {{host}}/api/tasks/000000000000000000000000
+
+###
+DELETE {{host}}/api/tasks/{{taskId}}

@@ -1,0 +1,94 @@
+body {
+  background: #f3f5f8;
+  color: #252b35;
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #345a80;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #dce1e8;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 5px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #cbd2db;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+button {
+  margin-top: 12px;
+  margin-right: 6px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 5px;
+  background: #345a80;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #284768;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e4e9;
+}
+
+.taskDetails {
+  flex: 1;
+}
+
+.taskDetails h3,
+.taskDetails p {
+  margin: 4px 0;
+}
+
+#message,
+#listMessage {
+  color: #555;
+}
+
+@media (max-width: 600px) {
+  .task {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  input,
+  textarea {
+    max-width: 100%;
+  }
+}
+

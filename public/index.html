@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3f5f8">
+  <title>Sumit To-Do List</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Sumit</h1>
+      <p>My simple to-do list</p>
+    </header>
+
+    <section class="panel">
+      <h2>Add a task</h2>
+      <form id="taskForm">
+        <label for="title">Task title</label>
+        <input id="title" name="title" maxlength="100" required>
+
+        <label for="description">Description</label>
+        <input id="description" name="description" type="text">
+
+        <label for="dueDate">Due date</label>
+        <input id="dueDate" name="dueDate" type="date">
+
+        <button type="submit">Add task</button>
+        <p id="message"></p>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>My tasks</h2>
+      <div id="taskList"></div>
+      <p id="listMessage"></p>
+      <a href="/api/tasks" target="_blank" rel="noreferrer">View API data</a>
+    </section>
+  </main>
+</body>
+</html>
+
